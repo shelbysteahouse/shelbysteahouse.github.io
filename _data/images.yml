@@ -75,3 +75,7 @@
   url: assets/images/ghibli.jpg
   caption: 'I''m not religeous y''all!'
   scroll: false
+- id: ghibli2
+  url: assets/images/ghibli2.jpg
+  caption: 'Tearoom'
+  scroll: false
